@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/parts/rubber_albedo.jpg" id="1_mtmbq"]
+[ext_resource type="Texture2D" path="res://assets/textures/parts/rubber_normal.jpg" id="2_y1i65"]
+
+[resource]
+resource_name = "rubber"
+albedo_color = Color(0.16470589, 0.16862746, 0.19215687, 1)
+albedo_texture = ExtResource("1_mtmbq")
+roughness = 0.92
+normal_enabled = true
+normal_scale = 1.6
+normal_texture = ExtResource("2_y1i65")
+uv1_scale = Vector3(2.857143, 2.857143, 2.857143)
+uv1_offset = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 4.0

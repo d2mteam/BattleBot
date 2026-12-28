@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/parts/steel_albedo.jpg" id="1_35g4v"]
+[ext_resource type="Texture2D" path="res://assets/textures/parts/steel_rough.jpg" id="2_henqh"]
+
+[resource]
+resource_name = "brass"
+albedo_color = Color(0.8862745, 0.6745098, 0.27058825, 1)
+albedo_texture = ExtResource("1_35g4v")
+metallic = 0.45
+roughness = 0.85
+roughness_texture = ExtResource("2_henqh")
+uv1_scale = Vector3(2, 2, 2)
+uv1_offset = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 4.0

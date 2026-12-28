@@ -1,0 +1,34 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/parts/paint_albedo.jpg" id="1_gplu8"]
+[ext_resource type="Texture2D" path="res://assets/textures/parts/paint_wear.jpg" id="2_j4awy"]
+[ext_resource type="Texture2D" path="res://assets/textures/parts/paint_normal.jpg" id="3_xe6ub"]
+
+[sub_resource type="Gradient" id="Gradient_7aich"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0.5529412, 0.5803922, 0.6156863, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_tq32e"]
+gradient = SubResource("Gradient_7aich")
+width = 4
+height = 4
+
+[resource]
+resource_name = "yellow"
+albedo_color = Color(1, 0.7764706, 0.21176471, 1)
+albedo_texture = ExtResource("1_gplu8")
+metallic = 1.0
+metallic_texture = ExtResource("2_j4awy")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_j4awy")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 0.8
+normal_texture = ExtResource("3_xe6ub")
+detail_enabled = true
+detail_mask = ExtResource("2_j4awy")
+detail_albedo = SubResource("GradientTexture2D_tq32e")
+uv1_scale = Vector3(2, 2, 2)
+uv1_offset = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 4.0

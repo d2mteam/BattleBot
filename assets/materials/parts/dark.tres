@@ -1,0 +1,29 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/parts/paint_wear.jpg" id="1_oehf0"]
+[ext_resource type="Texture2D" path="res://assets/textures/parts/dark_normal.jpg" id="2_soysd"]
+[ext_resource type="Texture2D" path="res://assets/textures/parts/dark_rough.jpg" id="3_4saes"]
+
+[sub_resource type="Gradient" id="Gradient_fth6c"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0.3254902, 0.3529412, 0.39215687, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_xdk57"]
+gradient = SubResource("Gradient_fth6c")
+width = 4
+height = 4
+
+[resource]
+resource_name = "dark"
+albedo_color = Color(0.20392157, 0.22352941, 0.2627451, 1)
+metallic = 0.25
+roughness_texture = ExtResource("3_4saes")
+normal_enabled = true
+normal_texture = ExtResource("2_soysd")
+detail_enabled = true
+detail_mask = ExtResource("1_oehf0")
+detail_albedo = SubResource("GradientTexture2D_xdk57")
+uv1_scale = Vector3(2, 2, 2)
+uv1_offset = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 4.0
