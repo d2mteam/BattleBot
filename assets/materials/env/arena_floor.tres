@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bk2kycmahnsd6"]
+
+[ext_resource type="Texture2D" uid="uid://c761yemk6vdg4" path="res://assets/textures/env/arena_floor_albedo.jpg" id="1_7ffri"]
+[ext_resource type="Texture2D" uid="uid://c2lsmryhlqy8f" path="res://assets/textures/env/arena_floor_normal.jpg" id="2_51yeo"]
+[ext_resource type="Texture2D" uid="uid://caxom42bne3hm" path="res://assets/textures/env/arena_floor_roughness.jpg" id="3_i0x0y"]
+
+[resource]
+albedo_color = Color(0.56, 0.52, 0.8, 1)
+albedo_texture = ExtResource("1_7ffri")
+metallic_specular = 0.45
+roughness_texture = ExtResource("3_i0x0y")
+normal_enabled = true
+normal_scale = 0.9
+normal_texture = ExtResource("2_51yeo")
+uv1_scale = Vector3(6, 6, 1)
+texture_filter = 5

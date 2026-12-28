@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/env/tread_plate_albedo.jpg" id="1_ed484"]
+[ext_resource type="Texture2D" path="res://assets/textures/env/tread_plate_normal.jpg" id="2_iqkn0"]
+[ext_resource type="Texture2D" path="res://assets/textures/env/tread_plate_roughness.jpg" id="3_lpqmt"]
+
+[resource]
+albedo_color = Color(0.5254902, 0.54509807, 0.5764706, 1)
+albedo_texture = ExtResource("1_ed484")
+metallic = 0.25
+roughness_texture = ExtResource("3_lpqmt")
+normal_enabled = true
+normal_scale = 0.65
+normal_texture = ExtResource("2_iqkn0")
+uv1_scale = Vector3(0.33333334, 0.33333334, 0.33333334)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 8.0
+texture_filter = 5

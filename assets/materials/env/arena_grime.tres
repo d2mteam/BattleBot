@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/env/arena_grime.jpg" id="1_x7b6f"]
+
+[resource]
+render_priority = -1
+transparency = 1
+blend_mode = 3
+shading_mode = 0
+disable_fog = true
+albedo_texture = ExtResource("1_x7b6f")
+texture_filter = 5
+disable_receive_shadows = true

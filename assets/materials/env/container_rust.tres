@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/env/container_albedo.jpg" id="1_p1kf4"]
+[ext_resource type="Texture2D" path="res://assets/textures/env/container_normal.jpg" id="2_1jcvl"]
+
+[resource]
+albedo_color = Color(0.70980394, 0.34117648, 0.23529412, 1)
+albedo_texture = ExtResource("1_p1kf4")
+roughness = 0.62
+normal_enabled = true
+normal_texture = ExtResource("2_1jcvl")
+uv1_scale = Vector3(0.41666666, 0.41666666, 0.41666666)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 8.0

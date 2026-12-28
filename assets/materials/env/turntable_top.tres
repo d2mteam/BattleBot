@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/env/turntable_albedo.jpg" id="1_wjsax"]
+
+[resource]
+albedo_texture = ExtResource("1_wjsax")
+metallic = 0.1
+roughness = 0.5
+texture_filter = 5

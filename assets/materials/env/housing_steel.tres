@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/env/steel_plates_albedo.jpg" id="1_717yy"]
+[ext_resource type="Texture2D" path="res://assets/textures/env/steel_plates_normal.jpg" id="2_8xh1o"]
+[ext_resource type="Texture2D" path="res://assets/textures/env/steel_plates_roughness.jpg" id="3_ulycd"]
+
+[resource]
+albedo_color = Color(0.35686275, 0.39215687, 0.4392157, 1)
+albedo_texture = ExtResource("1_717yy")
+metallic = 0.15
+roughness_texture = ExtResource("3_ulycd")
+normal_enabled = true
+normal_scale = 0.8
+normal_texture = ExtResource("2_8xh1o")
+uv1_scale = Vector3(0.25, 0.25, 0.25)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 8.0
+texture_filter = 5

@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://blgnvadux6rdk"]
+
+[ext_resource type="Texture2D" uid="uid://bsbri2i3gdkvm" path="res://assets/textures/env/skyline.png" id="1_y4myb"]
+
+[resource]
+render_priority = -20
+transparency = 1
+cull_mode = 1
+shading_mode = 0
+disable_fog = true
+albedo_color = Color(0.62, 0.32, 0.62, 1)
+albedo_texture = ExtResource("1_y4myb")
+uv1_scale = Vector3(4, 1.984, 1)
+uv1_offset = Vector3(0, 0.004, 0)

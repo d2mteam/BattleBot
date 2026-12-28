@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/materials/env/crowd.gdshader" id="1_crowd"]
+
+[resource]
+shader = ExtResource("1_crowd")
+shader_parameter/hop = 0.32
