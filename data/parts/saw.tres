@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="PackedScene" path="res://assets/parts/saw.glb" id="1_3xtfh"]
+[ext_resource type="Script" path="res://scripts/core/part_def.gd" id="2_gcryn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_imt7y"]
+size = Vector3(0.4, 0.4, 0.28)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_egfbl"]
+size = Vector3(0.3, 0.17, 0.86)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_hntu0"]
+height = 0.1
+
+[resource]
+script = ExtResource("2_gcryn")
+id = &"saw"
+title = "Bánh răng cưa"
+hint = "Quay liên tục, chạm đâu nghiền đó và hất đầu xe địch lên."
+kind = 5
+order = 12
+model = ExtResource("1_3xtfh")
+cells = Array[Vector3i]([Vector3i(0, 0, 0), Vector3i(0, -1, -1), Vector3i(0, 0, -1), Vector3i(0, 1, -1), Vector3i(0, -1, -2), Vector3i(0, 0, -2), Vector3i(0, 1, -2)])
+mount_dir = Vector3i(0, 0, 1)
+open_dirs = Array[Vector3i]([Vector3i(0, 0, 1)])
+anchor_only = true
+mass = 22.0
+hp = 90.0
+cost = 14
+shapes = Array[Shape3D]([SubResource("BoxShape3D_imt7y"), SubResource("BoxShape3D_egfbl"), SubResource("CylinderShape3D_hntu0")])
+shape_transforms = Array[Transform3D]([Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.11), Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.3), Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, -0.75)])
+damage = 72.0
+kick = 1500.0

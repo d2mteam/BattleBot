@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="PackedScene" path="res://assets/parts/wheel_small.glb" id="1_luoj0"]
+[ext_resource type="Script" path="res://scripts/core/part_def.gd" id="2_l004i"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_uqq1x"]
+height = 0.3
+radius = 0.36
+
+[resource]
+script = ExtResource("2_l004i")
+id = &"wheel_small"
+title = "Bánh nhỏ"
+hint = "Nhẹ, gầm thấp. Bánh nằm trước trọng tâm sẽ tự bẻ lái."
+kind = 2
+order = 3
+model = ExtResource("1_luoj0")
+mount_dir = Vector3i(-1, 0, 0)
+open_dirs = Array[Vector3i]([Vector3i(-1, 0, 0)])
+mirror_axis = 2
+hp = 110.0
+cost = 4
+shapes = Array[Shape3D]([SubResource("CylinderShape3D_uqq1x")])
+shape_transforms = Array[Transform3D]([Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0.03, 0, 0)])
+wheel_radius = 0.42
+wheel_grip = 1.1

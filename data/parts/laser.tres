@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="PackedScene" path="res://assets/parts/laser.glb" id="1_tpvlh"]
+[ext_resource type="Script" path="res://scripts/core/part_def.gd" id="2_ageyo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j6608"]
+size = Vector3(0.46, 0.5, 0.42)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5ncpo"]
+size = Vector3(0.38, 0.44, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8v7l1"]
+size = Vector3(0.16, 0.44, 0.95)
+
+[resource]
+script = ExtResource("2_ageyo")
+id = &"laser"
+title = "Pháo laze"
+hint = "Tháp pháo ray cao hai ô. Nạp rồi quét tia, xuyên hai khối, bắn qua đầu khối phía trước."
+kind = 8
+order = 8
+model = ExtResource("1_tpvlh")
+cells = Array[Vector3i]([Vector3i(0, 0, 0), Vector3i(0, 1, 0), Vector3i(0, 1, -1), Vector3i(0, 1, -2)])
+mount_dir = Vector3i(0, -1, 0)
+open_dirs = Array[Vector3i]([Vector3i(0, -1, 0)])
+anchor_only = true
+mass = 34.0
+hp = 130.0
+cost = 24
+shapes = Array[Shape3D]([SubResource("BoxShape3D_j6608"), SubResource("BoxShape3D_5ncpo"), SubResource("BoxShape3D_8v7l1")])
+shape_transforms = Array[Transform3D]([Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0), Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 0), Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, -0.73)])
+damage = 150.0
+rate = 0.4
+reach = 26.0
+recoil = 110.0

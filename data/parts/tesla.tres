@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="PackedScene" path="res://assets/parts/tesla.glb" id="1_hg01d"]
+[ext_resource type="Script" path="res://scripts/core/part_def.gd" id="2_ythfa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5dbo3"]
+size = Vector3(0.44, 0.22, 0.44)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eabkd"]
+size = Vector3(0.3, 0.74, 0.3)
+
+[resource]
+script = ExtResource("2_ythfa")
+id = &"tesla"
+title = "Súng điện"
+hint = "Địch lại gần là tự giật, hướng nào cũng tới. Tia nhảy qua bốn khối và làm xe địch chết máy trong chốc lát."
+kind = 11
+order = 11
+model = ExtResource("1_hg01d")
+cells = Array[Vector3i]([Vector3i(0, 0, 0), Vector3i(0, 1, 0)])
+mount_dir = Vector3i(0, -1, 0)
+open_dirs = Array[Vector3i]([Vector3i(0, -1, 0)])
+anchor_only = true
+mass = 24.0
+cost = 18
+shapes = Array[Shape3D]([SubResource("BoxShape3D_5dbo3"), SubResource("BoxShape3D_eabkd")])
+shape_transforms = Array[Transform3D]([Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14, 0), Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)])
+damage = 21.0
+rate = 0.7
+reach = 4.4

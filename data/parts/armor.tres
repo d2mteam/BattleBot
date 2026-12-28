@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PartDef" format=3 uid="uid://b0be266dd64uj"]
+
+[ext_resource type="PackedScene" uid="uid://ecy00m8karbg" path="res://assets/parts/armor.glb" id="1_wid3e"]
+[ext_resource type="Script" uid="uid://dl7yhqpe253ts" path="res://scripts/core/part_def.gd" id="2_kip7o"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q5hbs"]
+size = Vector3(0.48, 0.48, 0.48)
+
+[resource]
+script = ExtResource("2_kip7o")
+id = &"armor"
+title = "Giáp"
+hint = "Rất trâu nhưng nặng. Che chỗ hiểm bằng khối này."
+order = 1
+model = ExtResource("1_wid3e")
+mass = 25.0
+hp = 240.0
+cost = 5
+shapes = Array[Shape3D]([SubResource("BoxShape3D_q5hbs")])
+shape_transforms = Array[Transform3D]([Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)])

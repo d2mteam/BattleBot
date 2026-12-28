@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="PackedScene" path="res://assets/parts/wheel_big.glb" id="1_m33k2"]
+[ext_resource type="Script" path="res://scripts/core/part_def.gd" id="2_405u6"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_s1riq"]
+height = 0.4
+radius = 0.62
+
+[resource]
+script = ExtResource("2_405u6")
+id = &"wheel_big"
+title = "Bánh lớn"
+hint = "Chiếm 3x3 ô. Trèo khỏe, xe lật ngửa vẫn có thể chạy tiếp."
+kind = 2
+order = 4
+model = ExtResource("1_m33k2")
+cells = Array[Vector3i]([Vector3i(0, 0, 0), Vector3i(0, -1, -1), Vector3i(0, -1, 0), Vector3i(0, -1, 1), Vector3i(0, 0, -1), Vector3i(0, 0, 1), Vector3i(0, 1, -1), Vector3i(0, 1, 0), Vector3i(0, 1, 1)])
+mount_dir = Vector3i(-1, 0, 0)
+open_dirs = Array[Vector3i]([Vector3i(-1, 0, 0)])
+anchor_only = true
+mirror_axis = 2
+mass = 24.0
+hp = 200.0
+cost = 8
+shapes = Array[Shape3D]([SubResource("CylinderShape3D_s1riq")])
+shape_transforms = Array[Transform3D]([Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0.08, 0, 0)])
+wheel_radius = 0.72
+wheel_grip = 1.3

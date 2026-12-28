@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="PackedScene" path="res://assets/parts/mine.glb" id="1_ct8fq"]
+[ext_resource type="Script" path="res://scripts/core/part_def.gd" id="2_5fquf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0gqhi"]
+size = Vector3(0.46, 0.44, 0.44)
+
+[resource]
+script = ExtResource("2_5fquf")
+id = &"mine"
+title = "Rải mìn"
+hint = "Gắn sau đuôi. Vừa chạy vừa thả mìn, trị xe hay bám theo."
+kind = 13
+order = 15
+model = ExtResource("1_ct8fq")
+mount_dir = Vector3i(0, 0, -1)
+open_dirs = Array[Vector3i]([Vector3i(0, 0, -1), Vector3i(0, 1, 0), Vector3i(0, -1, 0), Vector3i(1, 0, 0), Vector3i(-1, 0, 0)])
+anchor_only = true
+mass = 16.0
+cost = 12
+shapes = Array[Shape3D]([SubResource("BoxShape3D_0gqhi")])
+shape_transforms = Array[Transform3D]([Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)])
+damage = 75.0
+rate = 0.3
+blast_radius = 1.4
+kick = 650.0

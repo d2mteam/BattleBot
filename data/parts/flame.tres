@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="PackedScene" path="res://assets/parts/flame.glb" id="1_5dust"]
+[ext_resource type="Script" path="res://scripts/core/part_def.gd" id="2_ntaer"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e5l4d"]
+size = Vector3(0.4, 0.38, 0.46)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s0dwg"]
+size = Vector3(0.16, 0.16, 0.4)
+
+[resource]
+script = ExtResource("2_ntaer")
+id = &"flame"
+title = "Phun lửa"
+hint = "Tầm ngắn, quét rộng. Khối trúng lửa còn cháy thêm một lúc."
+kind = 10
+order = 10
+model = ExtResource("1_5dust")
+cells = Array[Vector3i]([Vector3i(0, 0, 0), Vector3i(0, 0, -1)])
+mount_dir = Vector3i(0, -1, 0)
+open_dirs = Array[Vector3i]([Vector3i(0, -1, 0)])
+anchor_only = true
+mass = 20.0
+hp = 110.0
+cost = 16
+shapes = Array[Shape3D]([SubResource("BoxShape3D_e5l4d"), SubResource("BoxShape3D_s0dwg")])
+shape_transforms = Array[Transform3D]([Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03, 0), Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -0.42)])
+damage = 44.0
+reach = 4.6
+recoil = 40.0

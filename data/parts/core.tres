@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="PackedScene" path="res://assets/parts/core.glb" id="1_6unin"]
+[ext_resource type="Script" path="res://scripts/core/part_def.gd" id="2_k0lix"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_il1qn"]
+size = Vector3(0.48, 0.48, 0.48)
+
+[resource]
+script = ExtResource("2_k0lix")
+id = &"core"
+title = "Lõi"
+hint = "Trái tim của xe. Lõi nổ là thua. Có sẵn động cơ phụ rất yếu."
+kind = 0
+order = -1
+model = ExtResource("1_6unin")
+mass = 40.0
+hp = 350.0
+shapes = Array[Shape3D]([SubResource("BoxShape3D_il1qn")])
+shape_transforms = Array[Transform3D]([Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)])
+drive_force = 400.0
+drive_power = 2000.0

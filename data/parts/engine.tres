@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="PackedScene" path="res://assets/parts/engine.glb" id="1_8pt8b"]
+[ext_resource type="Script" path="res://scripts/core/part_def.gd" id="2_45q83"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ymus5"]
+size = Vector3(0.46, 0.42, 0.94)
+
+[resource]
+script = ExtResource("2_45q83")
+id = &"engine"
+title = "Động cơ"
+hint = "Chia đều lực cho mọi bánh đang chạm đất. Mất động cơ thì xe chỉ còn bò."
+kind = 3
+order = 5
+model = ExtResource("1_8pt8b")
+cells = Array[Vector3i]([Vector3i(0, 0, 0), Vector3i(0, 0, 1)])
+mass = 45.0
+hp = 150.0
+cost = 12
+shapes = Array[Shape3D]([SubResource("BoxShape3D_ymus5")])
+shape_transforms = Array[Transform3D]([Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03, 0.25)])
+drive_force = 1600.0
+drive_power = 8000.0

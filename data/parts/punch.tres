@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="PackedScene" path="res://assets/parts/punch.glb" id="1_sd72q"]
+[ext_resource type="Script" path="res://scripts/core/part_def.gd" id="2_sv63s"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_70me4"]
+size = Vector3(0.42, 0.42, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_crngd"]
+size = Vector3(0.36, 0.36, 0.5)
+
+[resource]
+script = ExtResource("2_sv63s")
+id = &"punch"
+title = "Găng đấm"
+hint = "Địch đứng trước mặt là đấm văng cả xe. Hợp để lật xe hoặc đẩy vào tường gai."
+kind = 12
+order = 13
+model = ExtResource("1_sd72q")
+cells = Array[Vector3i]([Vector3i(0, 0, 0), Vector3i(0, 0, -1)])
+mount_dir = Vector3i(0, 0, 1)
+open_dirs = Array[Vector3i]([Vector3i(0, 0, 1)])
+anchor_only = true
+mass = 26.0
+hp = 160.0
+cost = 14
+shapes = Array[Shape3D]([SubResource("BoxShape3D_70me4"), SubResource("BoxShape3D_crngd")])
+shape_transforms = Array[Transform3D]([Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1), Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.42)])
+damage = 45.0
+rate = 0.5
+kick = 1250.0
+recoil = 250.0

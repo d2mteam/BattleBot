@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="PartDef" format=3 uid="uid://bify36lp66yj6"]
+
+[ext_resource type="PackedScene" uid="uid://bl6bhulcedejv" path="res://assets/parts/bomb.glb" id="1_3s6ef"]
+[ext_resource type="Script" uid="uid://dl7yhqpe253ts" path="res://scripts/core/part_def.gd" id="2_yie8f"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_u3846"]
+radius = 0.21
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fpga7"]
+size = Vector3(0.44, 0.06, 0.44)
+
+[resource]
+script = ExtResource("2_yie8f")
+id = &"bomb"
+title = "Bom"
+hint = "Ném một lần khi địch ở gần. Coi chừng: bị bắn trúng là nổ ngay trên xe mình."
+kind = 6
+order = 14
+model = ExtResource("1_3s6ef")
+mount_dir = Vector3i(0, -1, 0)
+open_dirs = Array[Vector3i]([Vector3i(0, -1, 0)])
+mass = 12.0
+hp = 70.0
+cost = 8
+shapes = Array[Shape3D]([SubResource("SphereShape3D_u3846"), SubResource("BoxShape3D_fpga7")])
+shape_transforms = Array[Transform3D]([Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0), Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.22, 0)])
+damage = 115.0
+reach = 10.0
+blast_radius = 2.5
+kick = 900.0

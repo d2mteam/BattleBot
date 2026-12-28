@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="PackedScene" path="res://assets/parts/frame.glb" id="1_5rhbp"]
+[ext_resource type="Script" path="res://scripts/core/part_def.gd" id="2_r1hr0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wbo20"]
+size = Vector3(0.48, 0.48, 0.48)
+
+[resource]
+script = ExtResource("2_r1hr0")
+id = &"frame"
+title = "Khung"
+hint = "Nhẹ và rẻ. Dùng để nối các món với nhau."
+model = ExtResource("1_5rhbp")
+mass = 8.0
+hp = 90.0
+cost = 2
+shapes = Array[Shape3D]([SubResource("BoxShape3D_wbo20")])
+shape_transforms = Array[Transform3D]([Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)])

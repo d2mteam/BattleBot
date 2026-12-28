@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="PackedScene" path="res://assets/parts/cannon.glb" id="1_71l73"]
+[ext_resource type="Script" path="res://scripts/core/part_def.gd" id="2_l0nlk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rtt3j"]
+size = Vector3(0.44, 0.44, 0.46)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5trlc"]
+size = Vector3(0.22, 0.22, 0.5)
+
+[resource]
+script = ExtResource("2_l0nlk")
+id = &"cannon"
+title = "Đại bác"
+hint = "Bắn chậm, đạn nổ lan ra nhiều khối. Giật rất mạnh, xe nhẹ sẽ bị đẩy lùi."
+kind = 7
+order = 7
+model = ExtResource("1_71l73")
+cells = Array[Vector3i]([Vector3i(0, 0, 0), Vector3i(0, 0, -1)])
+mount_dir = Vector3i(0, -1, 0)
+open_dirs = Array[Vector3i]([Vector3i(0, -1, 0)])
+anchor_only = true
+mass = 38.0
+hp = 150.0
+cost = 20
+shapes = Array[Shape3D]([SubResource("BoxShape3D_rtt3j"), SubResource("BoxShape3D_5trlc")])
+shape_transforms = Array[Transform3D]([Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.02, 0), Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, -0.47)])
+damage = 62.0
+rate = 0.4
+reach = 30.0
+blast_radius = 1.2
+kick = 450.0
+recoil = 520.0
